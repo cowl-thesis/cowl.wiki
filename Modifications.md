@@ -21,6 +21,13 @@ Used for parsing principals e.g. `new Label('http://alice.com')`. Support for ht
 # Internal confinement
 Checks to prevent information leaking from a confined context.
 
+## Sandbox flags
+Set from XPCCOWL.
+
+- Document.domain flag.
+- Sandboxed navigation browsing context flag.
+- Sandboxed origin browsing context flag.
+
 ## PostMessage
 Placed a check in PostMessageEvent to drop silently.
 
